@@ -1,0 +1,2 @@
+This file stores the generator matrix of the Sobol sampler
+https://web.maths.unsw.edu.au/~fkuo/sobol/
